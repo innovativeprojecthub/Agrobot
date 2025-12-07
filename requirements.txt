@@ -1,0 +1,6 @@
+streamlit
+opencv-python-headless
+numpy
+tensorflow-cpu
+fpdf2
+Pillow
